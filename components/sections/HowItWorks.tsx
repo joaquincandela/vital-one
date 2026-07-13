@@ -27,7 +27,7 @@ export default function HowItWorks() {
   return (
     <section
       id="como-funciona"
-      className="bg-gradient-to-b from-slate-50 via-white to-cyan-50/70 py-[50px]"
+      className="bg-gradient-to-b from-slate-50 via-white to-cyan-50/70 py-12 sm:py-[50px]"
     >
       <div className="container">
         <div className="section-header">
@@ -40,7 +40,7 @@ export default function HowItWorks() {
           </p>
         </div>
 
-        <div className="relative mb-10 grid gap-8 md:grid-cols-3 md:gap-8 lg:gap-10">
+        <div className="relative mb-10 grid gap-5 sm:gap-6 md:grid-cols-3 md:gap-8 lg:gap-10">
           <div className="absolute left-[18%] right-[18%] top-6 hidden h-px bg-gradient-to-r from-transparent via-cyan-200 to-transparent md:block" />
 
           {steps.map((step, index) => (
@@ -56,12 +56,12 @@ export default function HowItWorks() {
                 {step.number}
               </div>
 
-              <div className="panel-premium p-5">
-                <h3 className="text-sm font-bold text-slate-950">
+              <div className="panel-premium p-5 sm:p-6">
+                <h3 className="text-base font-bold text-slate-950 md:text-sm lg:text-base">
                   {step.title}
                 </h3>
 
-                <p className="mt-2 text-xs leading-5 text-slate-600">
+                <p className="mt-2 text-sm leading-6 text-slate-600 md:text-xs md:leading-5 lg:text-sm lg:leading-6">
                   {step.description}
                 </p>
               </div>

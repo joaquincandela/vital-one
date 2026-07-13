@@ -70,7 +70,7 @@ export default function Navbar() {
     >
       <div className="container">
         <div
-          className={`glass-navbar mx-auto grid min-h-[60px] grid-cols-[1fr_auto_1fr] items-center ${
+          className={`glass-navbar mx-auto grid min-h-[60px] grid-cols-[1fr_auto] items-center gap-3 px-3 py-2 sm:px-4 lg:grid-cols-[1fr_auto_1fr] lg:gap-0 lg:px-0 lg:py-0 ${
             scrolled
               ? "glass-navbar-solid"
               : "border-white/12 bg-white/10 shadow-[0_18px_50px_rgba(15,23,42,0.12)]"
@@ -94,13 +94,13 @@ export default function Navbar() {
                   scrolled ? "text-slate-500" : "text-white/60"
                 }`}
               >
-                Nutrici&oacute;n premium
+                Nutrición premium
               </span>
             </div>
           </a>
 
           <div
-            className={`hidden justify-self-center h-[32px] items-center gap-10 rounded-full border px-2.5 lg:flex ${
+            className={`hidden h-[32px] items-center gap-10 justify-self-center rounded-full border px-2.5 lg:flex ${
               scrolled
                 ? "border-slate-200/80 bg-white/90 shadow-[0_16px_40px_rgba(15,23,42,0.06)]"
                 : "border-white/10 bg-white/8 backdrop-blur-md"
@@ -135,7 +135,7 @@ export default function Navbar() {
             aria-expanded={mobileMenu}
             aria-controls="mobile-menu"
             onClick={() => setMobileMenu((prev) => !prev)}
-            className={`ml-auto flex h-12 min-w-12 items-center justify-center rounded-full border transition-all duration-300 lg:hidden ${
+            className={`ml-auto flex h-12 min-w-12 items-center justify-center self-center rounded-full border transition-all duration-300 lg:hidden ${
               scrolled || mobileMenu
                 ? "border-slate-200/90 bg-white/92 text-slate-900 shadow-[0_14px_36px_rgba(15,23,42,0.09)]"
                 : "border-white/20 bg-white/10 text-white backdrop-blur-md"

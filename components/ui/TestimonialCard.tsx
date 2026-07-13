@@ -22,7 +22,7 @@ export default function TestimonialCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5 }}
-      className="panel-premium h-full p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgba(15,23,42,0.1)]"
+      className="panel-premium h-full p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_22px_55px_rgba(15,23,42,0.1)] sm:p-6"
     >
       <div className="mb-4 flex gap-1">
         {[...Array(5)].map((_, i) => (

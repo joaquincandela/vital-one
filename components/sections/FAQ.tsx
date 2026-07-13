@@ -34,9 +34,9 @@ export default function FAQ() {
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => setOpen(isOpen ? null : index)}
-                  className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-semibold text-slate-900 sm:px-7"
+                  className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left font-semibold text-slate-900 sm:gap-4 sm:px-7 sm:py-5"
                 >
-                  <span className="pr-4">{faq.question}</span>
+                  <span className="pr-2 text-[15px] leading-6 sm:pr-4 sm:text-base">{faq.question}</span>
 
                   <span
                     className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl transition-all duration-300 ${
@@ -62,7 +62,7 @@ export default function FAQ() {
                       transition={{ duration: 0.25, ease: "easeOut" }}
                       className="overflow-hidden"
                     >
-                      <div className="px-6 pb-6 leading-7 text-slate-600 sm:px-7">
+                      <div className="px-5 pb-5 text-[15px] leading-7 text-slate-600 sm:px-7 sm:pb-6">
                         {faq.answer}
                       </div>
                     </motion.div>

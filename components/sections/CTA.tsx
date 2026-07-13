@@ -16,10 +16,10 @@ export default function CTA() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mx-auto max-w-5xl rounded-[34px] border border-white/14 bg-white/10 px-6 py-9 text-center shadow-[0_28px_80px_rgba(15,23,42,0.2)] backdrop-blur-xl sm:px-10 sm:py-10 lg:px-14"
+          className="mx-auto max-w-5xl rounded-[30px] border border-white/14 bg-white/10 px-5 py-8 text-center shadow-[0_28px_80px_rgba(15,23,42,0.2)] backdrop-blur-xl sm:rounded-[34px] sm:px-10 sm:py-10 lg:px-14"
         >
-          <h2 className="text-4xl font-extrabold tracking-[-0.05em] text-white sm:text-5xl">
-            &iquest;Listo para Transformar tu Salud?
+          <h2 className="text-3xl font-extrabold tracking-[-0.05em] text-white sm:text-5xl">
+            ¿Listo para Transformar tu Salud?
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/78 sm:text-lg">
@@ -32,13 +32,13 @@ export default function CTA() {
               href="https://wa.me/51968255972"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-bento-whatsapp"
+              className="btn-bento-whatsapp w-full sm:w-auto"
             >
               <WhatsAppIcon className="h-[22px] w-[22px]" />
               Escribir por WhatsApp
             </a>
 
-            <a href="tel:+51968255972" className="btn-bento-light">
+            <a href="tel:+51968255972" className="btn-bento-light w-full sm:w-auto">
               <Phone size={22} />
               Llamar Ahora
             </a>

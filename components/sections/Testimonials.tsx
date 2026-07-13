@@ -10,13 +10,13 @@ export default function Testimonials() {
 
           <h2 className="title-balance">Lo Que Dicen Nuestros Clientes</h2>
 
-          <p className="mt-6 text-lg leading-8 text-slate-600">
+          <p className="mt-5 text-base leading-7 text-slate-600 sm:mt-6 sm:text-lg sm:leading-8">
             Miles de peruanos ya confían en Vital One para mejorar su
             bienestar.
           </p>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-5 sm:gap-6 lg:grid-cols-3">
           {testimonials.map((testimonial) => (
             <TestimonialCard key={testimonial.name} {...testimonial} />
           ))}

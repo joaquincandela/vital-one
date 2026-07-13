@@ -18,10 +18,10 @@ export default function ProductCard({ product }: Props) {
       transition={{ duration: 0.5 }}
       className="group panel-premium overflow-hidden border-slate-200/80 bg-white transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_28px_75px_rgba(15,23,42,0.12)]"
     >
-      <div className="relative flex min-h-[320px] items-center justify-center overflow-hidden bg-[linear-gradient(180deg,#f8fafc_0%,#eef6ff_100%)] p-7">
+      <div className="relative flex min-h-[280px] items-center justify-center overflow-hidden bg-[linear-gradient(180deg,#f8fafc_0%,#eef6ff_100%)] p-5 sm:min-h-[320px] sm:p-7">
         <div className="absolute inset-x-10 top-4 h-24 rounded-full bg-cyan-200/30 blur-3xl" />
 
-        <span className="absolute left-5 top-5 rounded-full border border-pink-200 bg-pink-500 px-4 py-2 text-xs font-bold text-white shadow-[0_12px_28px_rgba(233,30,99,0.24)]">
+        <span className="absolute left-5 top-5 z-10 rounded-full border border-pink-200 bg-pink-500 px-3 py-1.5 text-[11px] font-bold text-white shadow-[0_12px_28px_rgba(233,30,99,0.24)] sm:left-5 sm:top-5 sm:px-4 sm:py-2 sm:text-xs">
           {product.tag}
         </span>
 
@@ -36,8 +36,8 @@ export default function ProductCard({ product }: Props) {
         </div>
       </div>
 
-      <div className="p-7">
-        <h3 className="text-2xl font-bold tracking-[-0.04em] text-slate-950">
+      <div className="p-5 sm:p-7">
+        <h3 className="text-xl font-bold tracking-[-0.04em] text-slate-950 sm:text-2xl">
           {product.name}
         </h3>
 
@@ -55,7 +55,7 @@ export default function ProductCard({ product }: Props) {
         </ul>
 
         <div className="mt-8 flex flex-col gap-4 border-t border-slate-100 pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <span className="text-3xl font-extrabold tracking-[-0.04em] text-[#1a365d]">
+          <span className="text-[30px] font-extrabold tracking-[-0.04em] text-[#1a365d] sm:text-3xl">
             {product.price}
           </span>
 
@@ -63,7 +63,7 @@ export default function ProductCard({ product }: Props) {
             href={product.whatsappLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-bento-primary px-6 py-3 text-sm"
+            className="btn-bento-primary w-full px-6 py-3 text-sm sm:w-auto"
           >
             Comprar
           </a>
